@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://www.kaizenstat.com/logo.svg" alt="KaizenStat" width="96" height="96" />
+<img src="https://www.kaizenstat.com/logo.png" alt="KaizenStat" width="96" height="96" />
 
 <br />
 
@@ -220,7 +220,7 @@ kaizenstat/
 <tr>
 
 <td align="center" width="260">
-<img src="https://i.postimg.cc/02cvHZ2Y/IMG-4853.avif" width="88" height="88" style="border-radius:50%;object-fit:cover;" alt="Masuddar Rahaman" /><br />
+<img src="https://github.com/Masuddar.png" width="88" height="88" style="border-radius:50%;object-fit:cover;" alt="Masuddar Rahaman" /><br />
 <strong>Masuddar Rahaman</strong><br />
 <sub>Founder · Lead Architect</sub><br />
 <sub><em>Built KaizenStat from the ground up — the Python library, the learning ecosystem, and the infrastructure behind it. Focused on making ML engineering accessible to every student worldwide.</em></sub><br /><br />
