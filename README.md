@@ -229,7 +229,7 @@ kaizenstat/
 </td>
 
 <td align="center" width="260">
-<img src="https://i.postimg.cc/mZ9PZg1k/IMG-3848.avif" width="88" height="88" style="border-radius:50%;object-fit:cover;" alt="Kriti Sharma" /><br />
+<img src="https://i.postimg.cc/mZ9PZg1k/IMG-3848.avif" width="88" alt="Kriti Sharma" /><br />
 <strong>Kriti Sharma</strong><br />
 <sub>Co-founder · AI Research Lead</sub><br />
 <sub><em>Drives the KaizenStat learning curriculum and open-source research direction. Shapes how students engage with deep learning and predictive modeling through community-first challenges.</em></sub><br /><br />
